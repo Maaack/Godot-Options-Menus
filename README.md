@@ -11,13 +11,13 @@ For *Godot 4.8* (4.4+ compatible)
 
 [Example on itch.io](https://maaack.itch.io/godot-game-template) of *[Maaack's Game Template](https://github.com/Maaack/Godot-Game-Template)*, which includes additional features.
 
+This addon was originally made for Godot Wild Jam. To avoid ethical concerns and to be compatible with that jam, this repo has a no AI/LLM-generated output policy. Please open an [issue](https://github.com/Maaack/Godot-Options-Menus/issues) if there is a violation.  
+
 ## Objective
 
 Setup options menus and accessibility features in about 15 minutes.
 
 This addon plugs into an existing project. It is game agnostic (2D or 3D) and can work with multiple target resolutions, up to 4k and down to 640x360. It's meant to cover the needs for a typical game jam, while remaining scalable and extensible enough to support commercial games.
-
-This addon was originally made for Godot Wild Jam, and shares a no AI/LLM-gen policy. Please open an [issue](https://github.com/Maaack/Godot-Options-Menus/issues) if there is a violation.  
 
 ### Extras or Components
 
@@ -49,6 +49,9 @@ Conflicts that are safe to ignore:
 [Basic Setup](/docs/BasicSetup.md) is done through the setup wizard at **Project > Tools > Run Maaack's Options Menus Setup...**.  
 
 As part of setup, example scenes are copied out of `/addons/` into a desired folder (project root by default). These can be edited to fit requirements.
+
+> [!NOTE]  
+> Call `AppSettings.set_from_config()` in the game or opening scene to always load the player's saved settings.
 
 ### More Documentation
 
