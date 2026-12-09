@@ -7,7 +7,7 @@
 
 This plugin has options menus that aim to be easy to customize and persist settings in a user's config file.
 
-For *Godot 4.7* (4.4+ compatible)
+For *Godot 4.8* (4.4+ compatible)
 
 [Example on itch.io](https://maaack.itch.io/godot-game-template) of *[Maaack's Game Template](https://github.com/Maaack/Godot-Game-Template)*, which includes additional features.
 
