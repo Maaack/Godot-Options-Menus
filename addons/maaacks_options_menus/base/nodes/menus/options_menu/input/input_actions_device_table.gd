@@ -69,6 +69,10 @@ func _get_available_event_device_group(input_event : InputEvent, input_events: A
 func _assign_editing_input_event(input_event: InputEvent) -> void:
 	var input_events := InputMap.action_get_events(editing_action_name)
 	var action_group := _get_available_event_device_group(input_event, input_events)
+	if action_group == -1:
+		action_group = editing_action_group
+	else:
+		action_group = min(editing_action_group, action_group)
 	_assign_input_event_to_action_group(input_event, editing_action_name, action_group, editing_input_key)
 
 func _replace_action(action_name : String, readable_input_name : String = "", action_group: int = -1) -> void:
