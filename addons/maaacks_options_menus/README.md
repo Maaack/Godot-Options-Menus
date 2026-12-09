@@ -50,6 +50,9 @@ Conflicts that are safe to ignore:
 
 As part of setup, example scenes are copied out of `/addons/` into a desired folder (project root by default). These can be edited to fit requirements.
 
+> [!NOTE]  
+> Call `AppSettings.set_from_config()` in the game or opening scene to always load the player's saved settings.
+
 ### More Documentation
 
 [Options Menu Setup](/docs/OptionsMenuSetup.md)  
